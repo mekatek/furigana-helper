@@ -1,0 +1,50 @@
+{
+  "name": "@mekatek/furigana",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Japanese furigana and romaji generation using WASM morphological analysis",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "lindera-wasm-web-ipadic": "^1.2.0"
+  },
+  "dependencies": {
+    "wanakana": "^5.3.1"
+  },
+  "devDependencies": {
+    "lindera-wasm-web-ipadic": "^1.2.1",
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "keywords": [
+    "japanese",
+    "furigana",
+    "romaji",
+    "ruby",
+    "morphological-analysis",
+    "wasm",
+    "lindera"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mekatek/furigana"
+  }
+}
