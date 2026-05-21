@@ -13,10 +13,14 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "src",
+    "tsup.config.ts",
+    "tsconfig.json"
   ],
   "scripts": {
     "build": "tsup",
+    "prepare": "npm run build",
     "test": "vitest run",
     "test:watch": "vitest",
     "prepublishOnly": "npm run build"
